@@ -1,0 +1,83 @@
+TF,target,tissue
+ARNT,CENPA,breast
+ATF3,CENPA,"colon,patient,bone marrow,blood,embryo,liver"
+BCL6,CENPA,"blood,tonsil"
+BCOR,CENPA,"tonsil,embryo"
+BHLHE40,CENPA,"lung,bone marrow,liver,blood"
+BRD2,CENPA,kidney
+BRD4,CENPA,"brain,blood,bone,marrow,lung,blood,Human normal breast epithelial cells,retina,skin,nervous system,breast,cervix,other"
+CBFB,CENPA,"blood,pleura"
+CBX3,CENPA,bone marrow
+CBX8,CENPA,prostate
+CDK9,CENPA,"kidney,blood,Colon"
+CEBPA,CENPA,"liver,blood"
+CEBPB,CENPA,"blood,bone marrow,colon,liver,other,lung,breast"
+CREB1,CENPA,"uterus,bone marrow,liver,lung,embryo"
+CTCF,CENPA,"colon,skin,pancreas,vein,keratinocyte,prostate,spleen,renal cortex,fibroblast,gingival,retina,kidney,cell:rhabdomyoblast,ectoderm,cerebellar,liver,cell:LUHMES,aortic adventitial,other,epithelium,heart,lung,spinal cord,blood,bone marrow,breast,cervix,muscle,embryo,brain"
+E2F1,CENPA,"prostate,breast,lymphocyte,cell:Mesenchymal Stem Cells,bone,blood,cervix"
+E2F6,CENPA,"embryo,lung,bone marrow,cervix"
+E2F7,CENPA,colon
+EBF1,CENPA,"lymphocyte,blood"
+EGR1,CENPA,"breast,bone marrow,blood"
+ELF1,CENPA,"bone marrow,mesenchymal,blood,breast,other,lung,liver,colon,brain"
+EP300,CENPA,"renal cortex,kidney,cervix,colon,brain,uterus,cell:rhabdomyoblast,blood,breast"
+ERG,CENPA,"human aortic endothelial cell,prostate,blood"
+ESR1,CENPA,"endometrium,breast,bone,prostate,uterus,patient derived Pleaural Effusion,Breast Cancer patient-derived xenograft"
+ESR2,CENPA,"breast,bone"
+ETS1,CENPA,"bone marrow,blood,prostate,vein,kidney,blood,bone,marrow,lung"
+EZH1,CENPA,"Hematopoietic cells,liver"
+FLI1,CENPA,"mesenchymal,blood"
+FOS,CENPA,"blood,bone marrow,breast,cervix"
+FOSL1,CENPA,"breast,bone marrow,colon"
+FOXA1,CENPA,"breast,prostate,Pancreatic Ductal,lung"
+FOXA2,CENPA,"cells:Caco2,lung,unknown,skin,liver,embryo,endoderm"
+FOXH1,CENPA,embryo
+FOXM1,CENPA,"cervix,bone,breast"
+GABPA,CENPA,"prostate,cervix,mesenchymal,brain,embryo,bone marrow,lung,breast,blood,liver"
+GATA1,CENPA,"bone marrow,peripheral blood"
+GRHL2,CENPA,"Ovarian,bronchial,breast"
+GTF2B,CENPA,"lung,cervix"
+GTF3C2,CENPA,bone marrow
+HCFC1,CENPA,"cervix,bone marrow"
+HDAC1,CENPA,"blood,bone marrow,prostate"
+HDAC2,CENPA,"blood,prostate"
+IRF1,CENPA,"bone marrow,Pancreatic Ductal"
+JUN,CENPA,"coronary artery,bone marrow,cervix,human aortic endothelial cell,kidney,breast"
+KDM4C,CENPA,oesophagus
+KLF1,CENPA,blood
+KLF5,CENPA,"stomach,Pancreatic Ductal"
+KLF9,CENPA,other
+LMNB1,CENPA,lung
+MAX,CENPA,"vein,colon,blood,liver,cervix,bone marrow,lung,embryo,breast"
+MAZ,CENPA,"bone marrow,cervix,blood,liver,lung,Primitive interlobular tissue"
+MYB,CENPA,blood
+MYH11,CENPA,"blood,pleura"
+MYOD1,CENPA,myotube
+NFE2,CENPA,liver
+NFIC,CENPA,"uterus,brain"
+NFYB,CENPA,"bone marrow,blood,cervix"
+NKX2-1,CENPA,lung
+NOTCH1,CENPA,"lymphocyte,blood,bone,marrow"
+PBX1,CENPA,"bone marrow,breast"
+PBX3,CENPA,"lung,blood"
+RARG,CENPA,breast
+RXRG,CENPA,blood
+SMARCA4,CENPA,other
+SP1,CENPA,"colon,lung,liver,blood,bone marrow,embryo"
+SPI1,CENPA,"lung,adrenal gland,brain,skin,umbilical cord blood,penis,foreskin,placenta,embryo,heart,renal pelvis,renal cortex,stomach,breast,muscle,spinal cord,kidney,intestine,other,bone marrow,blood,testes"
+SUMO2,CENPA,"kidney,prostate"
+SUMO2/SUMO3,CENPA,unclear
+TAF3,CENPA,colon
+TBP,CENPA,"embryo,liver,cervix,bone marrow"
+TCF12,CENPA,"uterus,brain,blood,lung"
+TCF3,CENPA,blood
+TFAP2A,CENPA,"breast,cervix"
+TFAP2C,CENPA,"skin,breast,cervix"
+USF1,CENPA,"brain,lung,liver,blood,embryo,colon,uterus,bone marrow"
+USF2,CENPA,"cervix,bone marrow,embryo,liver,blood"
+WDR5,CENPA,mesenchymal
+YY1,CENPA,"lung,colon,liver,bone marrow,uterus,blood"
+ZBTB7A,CENPA,"liver,bone marrow,uterus"
+ZNF263,CENPA,"kidney,bone marrow"
+ZNF384,CENPA,bone marrow
+ZNF92,CENPA,retinal
