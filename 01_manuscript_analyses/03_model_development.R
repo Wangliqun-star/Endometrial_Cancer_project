@@ -109,7 +109,7 @@ cindex_comp(cc.glioma.lgg.gbm, res, model_name = FINAL_MODEL_NAME,
             dataset = names(use_list))
 dev.off()
 
-# ---- 8. core-feature screening and seven-gene signature (Figure 6b) ------------
+# ---- 8. core-feature screening and seven-gene signature (Figure 6d) ------------
 res.feature.all <- ML.Corefeature.Prog.Screen(
   InputMatrix = use_list$Dataset1,
   candidate_genes = geneList,
@@ -118,7 +118,7 @@ res.feature.all <- ML.Corefeature.Prog.Screen(
   seed = ML_SEED
 )
 fwrite(res.feature.all, file.path(MODEL_DIR, "top_gene.csv"))
-pdf(file.path(MAIN_FIG, "figure6b_screening_frequency.pdf"), width = 7, height = 5)
+pdf(file.path(MAIN_FIG, "figure6d_screening_frequency.pdf"), width = 7, height = 5)
 print(core_feature_rank(res.feature.all, top = N_SIGNATURE_GENES))
 dev.off()
 

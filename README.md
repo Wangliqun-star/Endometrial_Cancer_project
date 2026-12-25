@@ -31,7 +31,7 @@ All paths are relative to the repository root and are defined in `config.R`;
 │   ├── 07_mutation_analysis.R      MAF landscape, oncoplots, TMB
 │   ├── 08_nomogram.R               nomogram and calibration
 │   ├── 09_clinical_associations.R  CENPA / YY1 expression versus age, stage and OS
-│   └── 10_single_cell.R            GSE179640 / GSE173682 single-cell analysis
+│   └── 10_single_cell.R            GSE173682 single-cell analysis
 ├── 02_revision_analyses/
 │   ├── run_all.R
 │   ├── 01_cohort/                  01_gene_set.R, 02_cohort_split.R
